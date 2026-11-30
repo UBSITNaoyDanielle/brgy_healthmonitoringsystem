@@ -9,7 +9,7 @@ CREATE TABLE users (
     first_name VARCHAR(100) NOT NULL,
     last_name VARCHAR(100) NOT NULL,
     email VARCHAR(150),
-    role ENUM('ADMIN', 'BHW', 'NURSE', 'MHO', 'BNAO', 'HR') NOT NULL,
+    role ENUM('ADMIN', 'MIDWIFE', 'BHW', 'NURSE', 'MHO', 'BNAO', 'HR', 'BNS', 'HCA', 'HCS') NOT NULL,
     status ENUM('Active', 'Inactive') DEFAULT 'Active',
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
