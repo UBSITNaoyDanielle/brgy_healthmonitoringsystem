@@ -6,7 +6,7 @@ $password = "";
 $dbname = "bhsms";
 $charset = "utf8mb4";
 
-$dsn = "mysqli:host=$host;db=$dbname;charset=$charset";
+$dsn = "mysql:host=$host;db=$dbname;charset=$charset";
 
 $attributes = [
 	PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
